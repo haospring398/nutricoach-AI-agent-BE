@@ -1,0 +1,3227 @@
+{
+  "summary": "Chào Nguyễn Văn A, dựa trên mục tiêu GAIN_MUSCLE (Tăng cơ) và chỉ số cơ thể của bạn, tôi đã thiết kế một lộ trình tập luyện tập trung vào Hypertrophy (Phát triển kích thước cơ bắp) với cường độ trung bình cao. Lịch tập chia theo nhóm cơ (Push/Pull/Legs) kết hợp với các buổi Upper/Lower để tối ưu hóa tần suất kích thích cơ bắp. Chế độ ăn 2300 kcal được phân bổ giàu Protein (khoảng 1.8g-2g/kg trọng lượng cơ thể) để hỗ trợ phục hồi. Hãy đảm bảo ngủ đủ 7-8 tiếng mỗi ngày vì cơ bắp phát triển khi bạn nghỉ ngơi!",
+  "calories_target": 2300,
+  "daily_meals": [
+    {
+      "day": 1,
+      "meals": [
+        {
+          "name": "Bữa sáng (Giàu Protein & Carb chậm)",
+          "items": [
+            "3 quả trứng ốp la",
+            "100g yến mạch với sữa tươi không đường",
+            "1 quả chuối"
+          ],
+          "calories": 550
+        },
+        {
+          "name": "Bữa trưa (Cân bằng dinh dưỡng)",
+          "items": [
+            "200g ức gà áp chảo",
+            "2 bát cơm trắng (200g)",
+            "Bông cải xanh luộc"
+          ],
+          "calories": 750
+        },
+        {
+          "name": "Bữa phụ (Trước tập)",
+          "items": [
+            "1 muỗng Whey Protein (nếu có) hoặc 2 quả trứng luộc",
+            "1 quả táo"
+          ],
+          "calories": 300
+        },
+        {
+          "name": "Bữa tối (Phục hồi cơ bắp)",
+          "items": [
+            "150g thịt bò nạc xào hành tây",
+            "1 củ khoai lang luộc (150g)",
+            "Salad rau xanh với dầu oliu"
+          ],
+          "calories": 700
+        }
+      ],
+      "calories_estimate": 2300
+    },
+    {
+      "day": 2,
+      "meals": [
+        {
+          "name": "Bữa sáng",
+          "items": [
+            "Bánh mì đen kẹp ức gà và bơ",
+            "1 ly sữa đậu nành không đường"
+          ],
+          "calories": 550
+        },
+        {
+          "name": "Bữa trưa",
+          "items": [
+            "200g cá thu hoặc cá hồi áp chảo",
+            "2 bát cơm trắng",
+            "Rau muống xào tỏi (ít dầu)"
+          ],
+          "calories": 750
+        },
+        {
+          "name": "Bữa phụ",
+          "items": [
+            "1 hũ sữa chua Hy Lạp",
+            "30g hạt hạnh nhân/hạt điều"
+          ],
+          "calories": 300
+        },
+        {
+          "name": "Bữa tối",
+          "items": [
+            "150g thịt heo nạc (thăn) luộc/nướng",
+            "1 bát cơm trắng",
+            "Canh bí đỏ thịt bằm"
+          ],
+          "calories": 700
+        }
+      ],
+      "calories_estimate": 2300
+    },
+    {
+      "day": 3,
+      "meals": [
+        {
+          "name": "Bữa sáng",
+          "items": [
+            "Phở bò (ít bánh, nhiều thịt nạc)",
+            "1 ly nước cam ép"
+          ],
+          "calories": 550
+        },
+        {
+          "name": "Bữa trưa",
+          "items": [
+            "200g tôm rim tỏi",
+            "2 bát cơm trắng",
+            "Đậu bắp luộc"
+          ],
+          "calories": 750
+        },
+        {
+          "name": "Bữa phụ",
+          "items": [
+            "1 củ khoai lang luộc",
+            "1 hộp sữa tươi tách béo"
+          ],
+          "calories": 300
+        },
+        {
+          "name": "Bữa tối",
+          "items": [
+            "200g ức gà nướng mật ong",
+            "1 bát cơm trắng",
+            "Salad dưa chuột cà chua"
+          ],
+          "calories": 700
+        }
+      ],
+      "calories_estimate": 2300
+    },
+    {
+      "day": 4,
+      "meals": [
+        {
+          "name": "Bữa sáng",
+          "items": [
+            "Oatmeal (Yến mạch) trộn sữa chua và hạt chia",
+            "2 quả trứng luộc"
+          ],
+          "calories": 550
+        },
+        {
+          "name": "Bữa trưa",
+          "items": [
+            "150g thịt bò xào cần tây",
+            "2 bát cơm trắng",
+            "Canh rau ngót thịt bằm"
+          ],
+          "calories": 750
+        },
+        {
+          "name": "Bữa phụ",
+          "items": [
+            "1 quả chuối",
+            "1 muỗng bơ đậu phộng với bánh mì nguyên cám"
+          ],
+          "calories": 300
+        },
+        {
+          "name": "Bữa tối",
+          "items": [
+            "200g phi lê cá rô phi áp chảo",
+            "1 bát cơm trắng",
+            "Măng tây xào tỏi"
+          ],
+          "calories": 700
+        }
+      ],
+      "calories_estimate": 2300
+    },
+    {
+      "day": 5,
+      "meals": [
+        {
+          "name": "Bữa sáng",
+          "items": [
+            "3 quả trứng khuấy (Scrambled eggs) với phô mai",
+            "2 lát bánh mì đen"
+          ],
+          "calories": 550
+        },
+        {
+          "name": "Bữa trưa",
+          "items": [
+            "200g ức gà xào nấm",
+            "2 bát cơm trắng",
+            "Su su luộc"
+          ],
+          "calories": 750
+        },
+        {
+          "name": "Bữa phụ",
+          "items": [
+            "1 ly sinh tố bơ (ít đường)",
+            "1 quả trứng luộc"
+          ],
+          "calories": 300
+        },
+        {
+          "name": "Bữa tối",
+          "items": [
+            "150g thăn bò bít tết",
+            "Khoai tây nghiền (150g)",
+            "Đậu que luộc"
+          ],
+          "calories": 700
+        }
+      ],
+      "calories_estimate": 2300
+    },
+    {
+      "day": 6,
+      "meals": [
+        {
+          "name": "Bữa sáng",
+          "items": [
+            "Bún mọc (nhiều thịt nạc, không mỡ hành)",
+            "1 quả chuối"
+          ],
+          "calories": 550
+        },
+        {
+          "name": "Bữa trưa",
+          "items": [
+            "200g mực xào dứa và cần tỏi",
+            "2 bát cơm trắng",
+            "Rau cải chíp luộc"
+          ],
+          "calories": 750
+        },
+        {
+          "name": "Bữa phụ",
+          "items": [
+            "1 hũ sữa chua không đường",
+            "Hạt ngũ cốc Granola (30g)"
+          ],
+          "calories": 300
+        },
+        {
+          "name": "Bữa tối",
+          "items": [
+            "200g ức gà luộc chấm muối tiêu chanh",
+            "1 bát cơm trắng",
+            "Canh rong biển đậu hũ non"
+          ],
+          "calories": 700
+        }
+      ],
+      "calories_estimate": 2300
+    },
+    {
+      "day": 7,
+      "meals": [
+        {
+          "name": "Bữa sáng",
+          "items": [
+            "Pancake yến mạch chuối (làm từ trứng và yến mạch)",
+            "1 ly sữa tươi không đường"
+          ],
+          "calories": 550
+        },
+        {
+          "name": "Bữa trưa",
+          "items": [
+            "200g thịt nạc vai nướng sốt BBQ",
+            "2 bát cơm trắng",
+            "Bắp cải luộc"
+          ],
+          "calories": 750
+        },
+        {
+          "name": "Bữa phụ",
+          "items": [
+            "1 quả táo lớn",
+            "20g hạt óc chó/hạnh nhân"
+          ],
+          "calories": 300
+        },
+        {
+          "name": "Bữa tối",
+          "items": [
+            "150g tôm hấp sả",
+            "1 bát cơm trắng",
+            "Salad rau mầm và trứng luộc"
+          ],
+          "calories": 700
+        }
+      ],
+      "calories_estimate": 2300
+    }
+  ],
+  "exercise_plan": [
+    {
+      "day": 1,
+      "session_name": "Đẩy (Push Day) - Hypertrophy Focus",
+      "focus": "Ngực, Vai, Tay sau (Push)",
+      "duration_minutes": 60,
+      "exercises": [
+        {
+          "name": "Barbell Bench Press (Đẩy ngực ngang)",
+          "target_muscle": "Ngực (Chest)",
+          "sets": 4,
+          "reps": "8-10",
+          "rest_seconds": 90,
+          "notes": "Tập trung vào cảm nhận cơ ngực, hạ tạ chậm",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 3,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hsVHu7B1MTdr",
+                "name": "Palms In Incline Bench Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/DhC4s2apCJ.jpg",
+                "bodyParts": [
+                  "UPPER ARMS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "TRICEPS BRACHII"
+                ],
+                "secondaryMuscles": [
+                  "BRACHIORADIALIS",
+                  "ADDUCTOR BREVIS",
+                  "ANTERIOR DELTOID",
+                  "BRACHIALIS",
+                  "PECTORALIS MAJOR CLAVICULAR HEAD",
+                  "BICEPS BRACHII",
+                  "ADDUCTOR MAGNUS"
+                ],
+                "keywords": [
+                  "Dumbbell Incline Bench Press",
+                  "Upper Arm Workouts",
+                  "Dumbbell Exercise for Arms",
+                  "Incline Bench Press with Palms In",
+                  "Gym Exercise for Upper Arms",
+                  "Strength Training for Arms",
+                  "Palms In Dumbbell Press",
+                  "Incline Bench Dumbbell Workout",
+                  "Arm Toning Exercises",
+                  "Fitness Routine for Upper Arms"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hvzxocyjoGgL",
+                "name": "Standing Leg Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/uA2GpJrwkM.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BARBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Barbell Calf Raise",
+                  "Leg Calf Raise with Barbell",
+                  "Strengthening Calves with Barbell",
+                  "Barbell Exercise for Calf Muscles",
+                  "Standing Calf Workout",
+                  "Barbell Calves Training",
+                  "Standing Leg Calf Raise Technique",
+                  "How to do Standing Leg Calf Raise",
+                  "Barbell Workout for Strong Calves",
+                  "Standing Calf Raise with Barbell Exercise."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hxnFMotsXTj3",
+                "name": "Bench Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/A8OLBqBa26.jpg",
+                "bodyParts": [
+                  "CHEST"
+                ],
+                "equipments": [
+                  "BARBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "PECTORALIS MAJOR STERNAL HEAD"
+                ],
+                "secondaryMuscles": [
+                  "TRICEPS BRACHII",
+                  "ANTERIOR DELTOID",
+                  "PECTORALIS MAJOR CLAVICULAR HEAD"
+                ],
+                "keywords": [
+                  "Chest workout with barbell",
+                  "Barbell bench press exercise",
+                  "Strength training for chest",
+                  "Upper body workout with barbell",
+                  "Barbell chest exercises",
+                  "Bench press for chest muscles",
+                  "Building chest muscles with bench press",
+                  "Chest strengthening with barbell",
+                  "Bench press workout routine",
+                  "Barbell exercises for chest muscle growth"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Incline Dumbbell Press (Đẩy ngực trên với tạ đơn)",
+          "target_muscle": "Ngực trên (Upper Chest)",
+          "sets": 3,
+          "reps": "10-12",
+          "rest_seconds": 60,
+          "notes": "Ghế dốc 30-45 độ",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 6,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2haNJ3NA8yCE2",
+                "name": "Dumbbell Incline One Arm Hammer Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/qkXo99D6UI.jpg",
+                "bodyParts": [
+                  "UPPER ARMS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "RECTUS ABDOMINIS"
+                ],
+                "secondaryMuscles": [
+                  "TERES MAJOR",
+                  "PECTORALIS MAJOR CLAVICULAR HEAD",
+                  "TRAPEZIUS MIDDLE FIBERS"
+                ],
+                "keywords": [
+                  "One Arm Dumbbell Press",
+                  "Hammer Press Workout",
+                  "Incline Dumbbell Exercise",
+                  "Upper Arm Strengthening",
+                  "Single Arm Dumbbell Press",
+                  "Incline Hammer Press",
+                  "Dumbbell Workout for Arms",
+                  "One Arm Incline Press",
+                  "Upper Arm Dumbbell Exercise",
+                  "Single Hand Incline Dumbbell Press"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hMRXm49mM62z",
+                "name": "Arnold Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/L0IHjzfG7P.jpg",
+                "bodyParts": [
+                  "SHOULDERS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "ANTERIOR DELTOID"
+                ],
+                "secondaryMuscles": [
+                  "TRICEPS BRACHII",
+                  "LATERAL DELTOID",
+                  "SERRATUS ANTERIOR"
+                ],
+                "keywords": [
+                  "Arnold Dumbbell Press",
+                  "Shoulder Strengthening Exercises",
+                  "Arnold Press Workout",
+                  "Dumbbell Exercises for Shoulders",
+                  "Arnold Shoulder Press",
+                  "Bodybuilding Shoulder Workouts",
+                  "Arnold Schwarzenegger Shoulder Exercise",
+                  "How to do Arnold Press",
+                  "Dumbbell Arnold Press Technique",
+                  "Fitness Routine for Shoulder Muscles"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hs6camM22yBG",
+                "name": "Seated Shoulder Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/bQUAOjC7qA.jpg",
+                "bodyParts": [
+                  "SHOULDERS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "ANTERIOR DELTOID"
+                ],
+                "secondaryMuscles": [
+                  "PECTORALIS MAJOR CLAVICULAR HEAD",
+                  "TRICEPS BRACHII",
+                  "SERRATUS ANTERIOR",
+                  "LATERAL DELTOID"
+                ],
+                "keywords": [
+                  "Dumbbell Shoulder Press Exercise",
+                  "Seated Dumbbell Press Workout",
+                  "Shoulder Strengthening Exercises",
+                  "Dumbbell Exercises for Shoulders",
+                  "Seated Shoulder Press Routine",
+                  "Workout for Strong Shoulders",
+                  "Upper Body Dumbbell Exercise",
+                  "Seated Dumbbell Shoulder Press",
+                  "Shoulder Muscle Building Exercise",
+                  "Fitness Routine for Shoulder Press"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hsVHu7B1MTdr",
+                "name": "Palms In Incline Bench Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/DhC4s2apCJ.jpg",
+                "bodyParts": [
+                  "UPPER ARMS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "TRICEPS BRACHII"
+                ],
+                "secondaryMuscles": [
+                  "BRACHIORADIALIS",
+                  "ADDUCTOR BREVIS",
+                  "ANTERIOR DELTOID",
+                  "BRACHIALIS",
+                  "PECTORALIS MAJOR CLAVICULAR HEAD",
+                  "BICEPS BRACHII",
+                  "ADDUCTOR MAGNUS"
+                ],
+                "keywords": [
+                  "Dumbbell Incline Bench Press",
+                  "Upper Arm Workouts",
+                  "Dumbbell Exercise for Arms",
+                  "Incline Bench Press with Palms In",
+                  "Gym Exercise for Upper Arms",
+                  "Strength Training for Arms",
+                  "Palms In Dumbbell Press",
+                  "Incline Bench Dumbbell Workout",
+                  "Arm Toning Exercises",
+                  "Fitness Routine for Upper Arms"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hXfpvSshoXWG",
+                "name": "Dumbbell Clean and Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/1OBFu6DAxW.jpg",
+                "bodyParts": [
+                  "SHOULDERS",
+                  "BICEPS",
+                  "BACK",
+                  "THIGHS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "WEIGHTLIFTING",
+                "targetMuscles": [
+                  "BICEPS BRACHII",
+                  "ANTERIOR DELTOID",
+                  "STERNOCLEIDOMASTOID",
+                  "POSTERIOR DELTOID",
+                  "TRICEPS BRACHII",
+                  "RECTUS ABDOMINIS",
+                  "LATISSIMUS DORSI"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS",
+                  "DEEP HIP EXTERNAL ROTATORS",
+                  "LATERAL DELTOID",
+                  "ERECTOR SPINAE"
+                ],
+                "keywords": [
+                  "Dumbbell Clean and Press workout",
+                  "Weightlifting with Dumbbells",
+                  "Strength training exercises",
+                  "Full body workout with Dumbbells",
+                  "Dumbbell Clean and Press technique",
+                  "Dumbbell exercises for weightlifting",
+                  "Clean and Press dumbbell routine",
+                  "Home weightlifting exercises",
+                  "Dumbbell Clean and Press for muscle gain",
+                  "Intense Dumbbell Clean and Press workout."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hZ7uoN5JnUJY",
+                "name": "Dumbbell Decline One Arm Hammer Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/hxFWa9nXih.jpg",
+                "bodyParts": [
+                  "UPPER ARMS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "PECTORALIS MAJOR STERNAL HEAD"
+                ],
+                "secondaryMuscles": [
+                  "TRICEPS BRACHII",
+                  "PECTORALIS MAJOR CLAVICULAR HEAD",
+                  "ANTERIOR DELTOID"
+                ],
+                "keywords": [
+                  "One Arm Dumbbell Press",
+                  "Decline Hammer Press",
+                  "Upper Arms Dumbbell Exercise",
+                  "Single Arm Decline Press",
+                  "Dumbbell Decline Hammer Workout",
+                  "Upper Arms Strength Training",
+                  "One Arm Dumbbell Workout",
+                  "Hammer Press Arm Exercise",
+                  "Decline Dumbbell Press for Arms",
+                  "Single Arm Hammer Press Exercise"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Overhead Press (Đẩy vai tạ đòn)",
+          "target_muscle": "Vai (Shoulders)",
+          "sets": 3,
+          "reps": "8-10",
+          "rest_seconds": 90,
+          "notes": "Giữ lưng thẳng, không võng lưng",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 0,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": []
+          }
+        },
+        {
+          "name": "Lateral Raises (Dang vai tạ đơn)",
+          "target_muscle": "Vai giữa (Lateral Delts)",
+          "sets": 3,
+          "reps": "12-15",
+          "rest_seconds": 60,
+          "notes": "Không dùng đà, kiểm soát khi hạ tạ",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 1,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hS5UrMusVCEE",
+                "name": "Lateral Raise with Towel",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/22Tt0d6ekf.jpg",
+                "bodyParts": [
+                  "SHOULDERS"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "LATERAL DELTOID"
+                ],
+                "secondaryMuscles": [
+                  "ANTERIOR DELTOID",
+                  "SERRATUS ANTERIOR"
+                ],
+                "keywords": [
+                  "Bodyweight shoulder exercise",
+                  "Lateral Raise workout",
+                  "Towel exercise for shoulders",
+                  "Bodyweight Lateral Raise",
+                  "Shoulder strengthening with towel",
+                  "Home workout for shoulder muscles",
+                  "No-equipment shoulder exercise",
+                  "Lateral Raise with Towel technique",
+                  "Bodyweight exercise for deltoids",
+                  "Towel workout for upper body strength."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Tricep Pushdowns (Kéo cáp tay sau)",
+          "target_muscle": "Tay sau (Triceps)",
+          "sets": 3,
+          "reps": "12-15",
+          "rest_seconds": 60,
+          "notes": "Ép sát khuỷu tay vào thân người",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 0,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": []
+          }
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "session_name": "Kéo (Pull Day) - Hypertrophy Focus",
+      "focus": "Lưng, Tay trước (Pull)",
+      "duration_minutes": 60,
+      "exercises": [
+        {
+          "name": "Lat Pulldown (Kéo xô với máy)",
+          "target_muscle": "Lưng xô (Lats)",
+          "sets": 4,
+          "reps": "10-12",
+          "rest_seconds": 90,
+          "notes": "Ưỡn ngực, kéo thanh đòn về phía ngực trên",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 0,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": []
+          }
+        },
+        {
+          "name": "Seated Cable Row (Chèo thuyền cáp)",
+          "target_muscle": "Lưng giữa (Mid-back)",
+          "sets": 3,
+          "reps": "10-12",
+          "rest_seconds": 60,
+          "notes": "Ép chặt bả vai khi kéo về sau",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 2,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hhiWL8njJDZe",
+                "name": "Lever Seated Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/9TeNhxGH3F.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "LEVERAGE MACHINE"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "SOLEUS"
+                ],
+                "secondaryMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "keywords": [
+                  "Leverage Calf Workout",
+                  "Seated Calf Raise Machine Exercise",
+                  "Lever Machine Calf Training",
+                  "Calves Strengthening with Lever Machine",
+                  "Seated Lever Calf Raise Technique",
+                  "Lever Seated Calf Muscle Exercise",
+                  "Calf Building with Leverage Machine",
+                  "Lever Seated Calf Workout",
+                  "Leg Exercise with Lever Machine",
+                  "Muscle Toning Lever Seated Calf Raise."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hTs4q3ihihZs",
+                "name": "Seated Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/4TWa5X9NV0.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BARBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Seated Calf Raise workout",
+                  "Barbell Calf exercises",
+                  "Strengthening Calves with Barbell",
+                  "Seated Calf Raise technique",
+                  "Barbell exercises for calves",
+                  "How to do Seated Calf Raises",
+                  "Gym workouts for calf muscles",
+                  "Seated Barbell Calf Raise",
+                  "Calf muscle building exercises",
+                  "Detailed guide on Seated Calf Raises."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Face Pulls (Kéo cáp ngang mặt)",
+          "target_muscle": "Vai sau (Rear Delts)",
+          "sets": 3,
+          "reps": "15-20",
+          "rest_seconds": 60,
+          "notes": "Tốt cho sức khỏe vai và tư thế",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 0,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": []
+          }
+        },
+        {
+          "name": "Barbell Curls (Cuốn tạ đòn)",
+          "target_muscle": "Tay trước (Biceps)",
+          "sets": 3,
+          "reps": "10-12",
+          "rest_seconds": 60,
+          "notes": "Không đung đưa người",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 0,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": []
+          }
+        },
+        {
+          "name": "Hammer Curls (Cuốn tạ hình búa)",
+          "target_muscle": "Tay trước & Cẳng tay (Brachialis)",
+          "sets": 3,
+          "reps": "12-15",
+          "rest_seconds": 60,
+          "notes": "Phát triển độ dày tay trước và cẳng tay",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 3,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hgCHNgtVLHna",
+                "name": "Cross Body Hammer Curl",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/6vI4gkByYk.jpg",
+                "bodyParts": [
+                  "FOREARMS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "BRACHIORADIALIS"
+                ],
+                "secondaryMuscles": [
+                  "BICEPS BRACHII",
+                  "BRACHIALIS"
+                ],
+                "keywords": [
+                  "Dumbbell Cross Body Hammer Curl",
+                  "Forearm strengthening exercises",
+                  "Dumbbell exercises for arms",
+                  "Cross Body Hammer Curl technique",
+                  "How to do Cross Body Hammer Curl",
+                  "Bicep and forearm workouts",
+                  "Dumbbell Hammer Curl variations",
+                  "Cross Body Dumbbell Curl",
+                  "Arm workouts with Dumbbells",
+                  "Effective forearm exercises with Dumbbells"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hGioS8HumEF7",
+                "name": "Hammer Curl",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/kCGgHyMFzA.jpg",
+                "bodyParts": [
+                  "FOREARMS"
+                ],
+                "equipments": [
+                  "CABLE"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "BRACHIORADIALIS"
+                ],
+                "secondaryMuscles": [
+                  "BICEPS BRACHII",
+                  "BRACHIALIS"
+                ],
+                "keywords": [
+                  "Cable Hammer Curl workout",
+                  "Forearm strengthening exercises",
+                  "Hammer Curl with Cable technique",
+                  "Cable exercises for arm muscles",
+                  "How to do Hammer Curl with Cable",
+                  "Forearm workout with Cable",
+                  "Gym exercises for stronger forearms",
+                  "Cable Hammer Curl tutorial",
+                  "Guides for Cable Hammer Curl",
+                  "Effective forearm exercises with Cable"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hqjVS3nwBoyr",
+                "name": "Two Legs Hammer Curl with Towel ",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/FSiUO8Qvgu.jpg",
+                "bodyParts": [
+                  "BICEPS",
+                  "UPPER ARMS"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "BRACHIORADIALIS"
+                ],
+                "secondaryMuscles": [
+                  "BRACHIALIS",
+                  "BICEPS BRACHII"
+                ],
+                "keywords": [
+                  "Bodyweight Hammer Curl Exercise",
+                  "Two Legs Hammer Curl Workout",
+                  "Biceps Strengthening Exercise",
+                  "Upper Arms Bodyweight Workout",
+                  "Towel Hammer Curl Routine",
+                  "Home Workout for Biceps",
+                  "Bodyweight Exercise for Upper Arms",
+                  "Towel Grip Hammer Curl",
+                  "Two Legs Bicep Curl with Towel",
+                  "Bodyweight Arm Strengthening Exercise"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "session_name": "Chân (Leg Day) - Hypertrophy Focus",
+      "focus": "Chân, Mông (Legs)",
+      "duration_minutes": 60,
+      "exercises": [
+        {
+          "name": "Barbell Squats (Gánh tạ đòn)",
+          "target_muscle": "Đùi trước, Mông (Quads, Glutes)",
+          "sets": 4,
+          "reps": "8-10",
+          "rest_seconds": 120,
+          "notes": "Xuống sâu nhất có thể với lưng thẳng",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 0,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": []
+          }
+        },
+        {
+          "name": "Leg Press (Đạp đùi)",
+          "target_muscle": "Toàn bộ chân (Legs)",
+          "sets": 3,
+          "reps": "12-15",
+          "rest_seconds": 90,
+          "notes": "Không khóa khớp gối khi đẩy lên",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 0,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": []
+          }
+        },
+        {
+          "name": "Leg Curls (Móc đùi sau)",
+          "target_muscle": "Đùi sau (Hamstrings)",
+          "sets": 3,
+          "reps": "12-15",
+          "rest_seconds": 60,
+          "notes": "Kiểm soát nhịp hạ tạ",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 0,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": []
+          }
+        },
+        {
+          "name": "Leg Extensions (Đá đùi trước)",
+          "target_muscle": "Đùi trước (Quads)",
+          "sets": 3,
+          "reps": "12-15",
+          "rest_seconds": 60,
+          "notes": "Gồng chặt cơ đùi ở đỉnh động tác",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 0,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": []
+          }
+        },
+        {
+          "name": "Standing Calf Raises (Nhón bắp chân)",
+          "target_muscle": "Bắp chân (Calves)",
+          "sets": 4,
+          "reps": "15-20",
+          "rest_seconds": 60,
+          "notes": "Nhún hết biên độ chuyển động",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 11,
+              "hasNextPage": true,
+              "hasPreviousPage": false,
+              "nextCursor": "exr_41n2hwoc6PkW1UJJ"
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hcm5HH6H684G",
+                "name": "Calf Raise from Deficit with Chair Supported",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/po63VThsX2.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Deficit Calf Raise with Chair Support",
+                  "Bodyweight Calf Exercise",
+                  "Calves Workout at Home",
+                  "Chair Supported Calf Raises",
+                  "Calf Strengthening Exercise",
+                  "Bodyweight Deficit Calf Raises",
+                  "Fitness Routine for Calves",
+                  "Chair Assisted Calf Workout",
+                  "Home Exercise for Strong Calves",
+                  "Bodyweight Exercise for Calf Muscles"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hdWu3oaCGdWT",
+                "name": "Standing Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/RfXMrjCG6o.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Dumbbell Calf Raise",
+                  "Calf Strengthening Exercise",
+                  "Dumbbell Exercise for Calves",
+                  "Standing Calf Raise with Dumbbells",
+                  "Lower Leg Workout",
+                  "Dumbbell Calf Workout",
+                  "Muscle Building Exercise for Calves",
+                  "Home Exercise for Strong Calves",
+                  "Dumbbell Standing Calf Raise",
+                  "Fitness Routine for Calves."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hhiWL8njJDZe",
+                "name": "Lever Seated Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/9TeNhxGH3F.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "LEVERAGE MACHINE"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "SOLEUS"
+                ],
+                "secondaryMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "keywords": [
+                  "Leverage Calf Workout",
+                  "Seated Calf Raise Machine Exercise",
+                  "Lever Machine Calf Training",
+                  "Calves Strengthening with Lever Machine",
+                  "Seated Lever Calf Raise Technique",
+                  "Lever Seated Calf Muscle Exercise",
+                  "Calf Building with Leverage Machine",
+                  "Lever Seated Calf Workout",
+                  "Leg Exercise with Lever Machine",
+                  "Muscle Toning Lever Seated Calf Raise."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hMydkzFvswVX",
+                "name": "Side Two Front Toe Touching ",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/jJOZ9F9HyC.jpg",
+                "bodyParts": [
+                  "BACK",
+                  "HIPS",
+                  "WAIST"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "PECTINEUS",
+                  "SERRATUS ANTE"
+                ],
+                "secondaryMuscles": [],
+                "keywords": [
+                  "Body weight exercise for back",
+                  "Side Two Front Toe Touching workout",
+                  "Waist toning exercises",
+                  "Hips strengthening workout",
+                  "Back stretching exercises",
+                  "Body weight workout for hips and waist",
+                  "Side Two Front Toe Touching routine",
+                  "Waist and back exercises",
+                  "Body weight exercises for hips",
+                  "Toe touching exercises for back and waist."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hQtaWxPLNFwX",
+                "name": "Dumbbell Standing Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/fNMPMnyrNL.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Dumbbell Calf Exercise",
+                  "Standing Calf Raise with Dumbbells",
+                  "Dumbbell Workout for Calves",
+                  "Strengthen Calves with Dumbbells",
+                  "Dumbbell Calves Raise",
+                  "Standing Dumbbell Calf Workout",
+                  "Calves Building Exercise with Dumbbells",
+                  "Dumbbell Exercise for Strong Calves",
+                  "Dumbbell Standing Calf Raise Technique",
+                  "Calf Muscle Workout with Dumbbells"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hSGs9Q3NVGhs",
+                "name": "Bodyweight Standing Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/HbR3LMueKg.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Bodyweight calf exercises",
+                  "Standing calf raises without weights",
+                  "No-equipment calf workout",
+                  "Bodyweight exercises for stronger calves",
+                  "Home calf muscle workout",
+                  "Bodyweight standing calf raise technique",
+                  "Improving calf muscles at home",
+                  "Body weight calf strengthening exercises",
+                  "Standing calf raises bodyweight workout",
+                  "Bodyweight workout for calf muscles"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hSq88Ni3KCny",
+                "name": "Standing Alternate Arms Circling ",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/MNEbf0CfLo.jpg",
+                "bodyParts": [
+                  "CHEST",
+                  "SHOULDERS"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "ADDUCTOR BREVIS"
+                ],
+                "secondaryMuscles": [
+                  "SPLENIUS"
+                ],
+                "keywords": [
+                  "Bodyweight chest exercise",
+                  "Shoulder strengthening workout",
+                  "Standing arm circles",
+                  "Alternate arm circling exercise",
+                  "Bodyweight shoulder exercise",
+                  "Chest workout at home",
+                  "No-equipment chest and shoulder workout",
+                  "Standing upper body workout",
+                  "Bodyweight arm circling",
+                  "Arm rotation exercise for chest and shoulders"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hTs4q3ihihZs",
+                "name": "Seated Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/4TWa5X9NV0.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BARBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Seated Calf Raise workout",
+                  "Barbell Calf exercises",
+                  "Strengthening Calves with Barbell",
+                  "Seated Calf Raise technique",
+                  "Barbell exercises for calves",
+                  "How to do Seated Calf Raises",
+                  "Gym workouts for calf muscles",
+                  "Seated Barbell Calf Raise",
+                  "Calf muscle building exercises",
+                  "Detailed guide on Seated Calf Raises."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hvzxocyjoGgL",
+                "name": "Standing Leg Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/uA2GpJrwkM.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BARBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Barbell Calf Raise",
+                  "Leg Calf Raise with Barbell",
+                  "Strengthening Calves with Barbell",
+                  "Barbell Exercise for Calf Muscles",
+                  "Standing Calf Workout",
+                  "Barbell Calves Training",
+                  "Standing Leg Calf Raise Technique",
+                  "How to do Standing Leg Calf Raise",
+                  "Barbell Workout for Strong Calves",
+                  "Standing Calf Raise with Barbell Exercise."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hwoc6PkW1UJJ",
+                "name": "Barbell Standing Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/INNldWkUb2.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BARBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Barbell Calf Workouts",
+                  "Standing Calf Raise Exercise",
+                  "Calf Muscle Building with Barbell",
+                  "Barbell Exercises for Calves",
+                  "Strengthen Calves with Barbell",
+                  "Barbell Standing Calf Raise Technique",
+                  "How to do Barbell Standing Calf Raises",
+                  "Barbell Workout for Strong Calves",
+                  "Barbell Calf Raise Instructions",
+                  "Standing Barbell Calf Muscle Exercise"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "session_name": "Ngày nghỉ (Rest Day)",
+      "focus": "Phục hồi (Recovery)",
+      "duration_minutes": 20,
+      "exercises": [
+        {
+          "name": "Light Stretching (Giãn cơ nhẹ nhàng)",
+          "target_muscle": "Toàn thân",
+          "sets": 1,
+          "reps": "30 giây mỗi tư thế",
+          "rest_seconds": 0,
+          "notes": "Tập trung vào các nhóm cơ bị mỏi",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 6,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hhBHuvSdAeCJ",
+                "name": "Neck Circle Stretch",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/fSeq0pA6of.jpg",
+                "bodyParts": [
+                  "NECK"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "STERNOCLEIDOMASTOID"
+                ],
+                "secondaryMuscles": [
+                  "LEVATOR SCAPULAE",
+                  "SPLENIUS"
+                ],
+                "keywords": [
+                  "Neck Circle Stretch Exercise",
+                  "Body Weight Neck Exercises",
+                  "Neck Stretching Techniques",
+                  "Neck Muscle Strengthening",
+                  "Bodyweight Neck Training",
+                  "Neck Mobility Exercises",
+                  "Neck Circle Stretching Routine",
+                  "Bodyweight Exercises for Neck Pain",
+                  "Neck Flexibility Workouts",
+                  "Neck Muscle Stretching with Body Weight"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hJ5Harig7K7F",
+                "name": "Seated Shoulder Flexor Depresor Retractor Stretch",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/FIQG6bbnXn.jpg",
+                "bodyParts": [
+                  "SHOULDERS"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "ANTERIOR DELTOID"
+                ],
+                "secondaryMuscles": [
+                  "LATISSIMUS DORSI",
+                  "PECTORALIS MAJOR CLAVICULAR HEAD"
+                ],
+                "keywords": [
+                  "Bodyweight Shoulder Exercise",
+                  "Shoulder Flexor Depressor Stretch",
+                  "Seated Shoulder Stretch",
+                  "Bodyweight Shoulder Flexor Workout",
+                  "Shoulder Retractor Stretching Exercise",
+                  "Seated Shoulder Depressor Exercise",
+                  "Bodyweight Exercise for Shoulder Strength",
+                  "Shoulder Flexor Depressor Retractor Stretch",
+                  "Seated Bodyweight Shoulder Workout",
+                  "Shoulder Stretching with Body Weight"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hLUqpev5gSzJ",
+                "name": "Thoracic Bridge",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/HnzSBTWHIN.jpg",
+                "bodyParts": [
+                  "FULL BODY"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRETCHING",
+                "targetMuscles": [
+                  "LEVATOR SCAPULAE",
+                  "SOLEUS",
+                  "ERECTOR SPINAE",
+                  "GRACILIS"
+                ],
+                "secondaryMuscles": [
+                  "TRAPEZIUS UPPER FIBERS",
+                  "TRAPEZIUS LOWER FIBERS",
+                  "QUADRICEPS",
+                  "ILIOPSOAS"
+                ],
+                "keywords": [
+                  "Thoracic Bridge exercise",
+                  "Body weight stretching exercises",
+                  "Thoracic Bridge workout",
+                  "Stretching exercises for flexibility",
+                  "Body weight exercises for back",
+                  "Thoracic Bridge stretch",
+                  "Body weight thoracic bridge",
+                  "Thoracic mobility exercises",
+                  "Back stretching workouts",
+                  "Full body stretching exercises"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hnx1hnDdketU",
+                "name": "Feet and Ankles Stretch ",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/vHJtDbXlIJ.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "SOLEUS",
+                  "SERRATUS ANTE"
+                ],
+                "secondaryMuscles": [],
+                "keywords": [
+                  "Bodyweight calf exercises",
+                  "Feet and ankles stretching routine",
+                  "Calves strengthening exercises",
+                  "Bodyweight exercises for ankle flexibility",
+                  "Feet and ankles stretch workout",
+                  "Home exercises for stronger calves",
+                  "Bodyweight stretching for feet and ankles",
+                  "Calves workout with body weight",
+                  "Ankle flexibility bodyweight exercises",
+                  "Strengthening calves with body weight"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hPvwqp7Pwvks",
+                "name": "Seated Single Leg Hamstring Stretch",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/YdXpEDZsr4.jpg",
+                "bodyParts": [
+                  "HAMSTRINGS",
+                  "THIGHS"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "HAMSTRINGS"
+                ],
+                "secondaryMuscles": [],
+                "keywords": [
+                  "Single Leg Hamstring Stretch",
+                  "Bodyweight Hamstring Exercises",
+                  "Seated Hamstring Stretch",
+                  "Thigh Stretching Exercises",
+                  "Bodyweight Leg Stretches",
+                  "Seated Single Leg Stretch",
+                  "Hamstring Stretching Techniques",
+                  "Single Leg Thigh Stretch",
+                  "Bodyweight Hamstring Stretch",
+                  "Seated Hamstring and Thigh Stretch."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hqw5LsDpeE2i",
+                "name": "Elbow Flexor Stretch",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/SXpaJB2P09.jpg",
+                "bodyParts": [
+                  "UPPER ARMS"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "BRACHIALIS"
+                ],
+                "secondaryMuscles": [
+                  "BICEPS BRACHII"
+                ],
+                "keywords": [
+                  "Bodyweight Elbow Flexor Stretch",
+                  "Upper Arm Stretch Exercises",
+                  "Elbow Flexor Bodyweight Workout",
+                  "Arm Toning Exercises",
+                  "Bodyweight Exercises for Upper Arms",
+                  "Elbow Flexor Stretching Techniques",
+                  "Home Workout for Upper Arms",
+                  "Flexor Stretch for Elbow Pain",
+                  "Bodyweight Training for Arm Muscles",
+                  "Upper Arm Strengthening Exercises"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Walking (Đi bộ nhẹ nhàng)",
+          "target_muscle": "Tim mạch",
+          "sets": 1,
+          "reps": "20 phút",
+          "rest_seconds": 0,
+          "notes": "Thư giãn tinh thần và hỗ trợ lưu thông máu",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 1,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hmFcGGUCS289",
+                "name": "Walking High Knees Lunge",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/ZxaRouBw7h.jpg",
+                "bodyParts": [
+                  "THIGHS",
+                  "QUADRICEPS",
+                  "HAMSTRINGS",
+                  "CALVES",
+                  "HIPS"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "CARDIO",
+                "targetMuscles": [
+                  "TENSOR FASCIAE LATAE",
+                  "SPLENIUS",
+                  "RECTUS ABDOMINIS",
+                  "QUADRICEPS"
+                ],
+                "secondaryMuscles": [
+                  "HAMSTRINGS",
+                  "BICEPS BRACHII",
+                  "GRACILIS",
+                  "SARTORIUS"
+                ],
+                "keywords": [
+                  "High Knees Lunge Workout",
+                  "Bodyweight Cardio Exercise",
+                  "Walking Lunge with High Knees",
+                  "Bodyweight High Knees Lunge",
+                  "Cardiovascular Walking Lunge Exercise",
+                  "High Knees Lunge Bodyweight Training",
+                  "Walking High Knees Lunge Cardio Workout",
+                  "High Knees Bodyweight Lunge Exercise",
+                  "Cardio Training with Walking High Knees Lunge",
+                  "Bodyweight Exercise for Cardio - Walking High Knees Lunge"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "notes": "Nghỉ ngơi hoàn toàn để cơ bắp hồi phục và phát triển. Có thể đi bộ nhẹ nhàng."
+    },
+    {
+      "day": 5,
+      "session_name": "Thân trên (Upper Body) - Hypertrophy Focus",
+      "focus": "Thân trên (Upper Body)",
+      "duration_minutes": 65,
+      "exercises": [
+        {
+          "name": "Dumbbell Bench Press (Đẩy ngực tạ đơn)",
+          "target_muscle": "Ngực (Chest)",
+          "sets": 3,
+          "reps": "10-12",
+          "rest_seconds": 90,
+          "notes": "Tăng biên độ chuyển động hơn tạ đòn",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 9,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hbLX4XH8xgN7",
+                "name": "Dumbbell Single Leg Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/bAEQLWIqH4.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Dumbbell Calf Raise Exercise",
+                  "Single Leg Calf Workout with Dumbbell",
+                  "Dumbbell Exercise for Strong Calves",
+                  "Strengthen Calves with Dumbbell",
+                  "One Leg Dumbbell Calf Raise",
+                  "Dumbbell Workout for Calves",
+                  "Single Leg Calf Raise with Weights",
+                  "Dumbbell Single Leg Calf Strengthening",
+                  "Calf Muscle Building with Dumbbell",
+                  "Dumbbell Weighted Single Leg Calf Raise."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hgCHNgtVLHna",
+                "name": "Cross Body Hammer Curl",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/6vI4gkByYk.jpg",
+                "bodyParts": [
+                  "FOREARMS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "BRACHIORADIALIS"
+                ],
+                "secondaryMuscles": [
+                  "BICEPS BRACHII",
+                  "BRACHIALIS"
+                ],
+                "keywords": [
+                  "Dumbbell Cross Body Hammer Curl",
+                  "Forearm strengthening exercises",
+                  "Dumbbell exercises for arms",
+                  "Cross Body Hammer Curl technique",
+                  "How to do Cross Body Hammer Curl",
+                  "Bicep and forearm workouts",
+                  "Dumbbell Hammer Curl variations",
+                  "Cross Body Dumbbell Curl",
+                  "Arm workouts with Dumbbells",
+                  "Effective forearm exercises with Dumbbells"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hMRXm49mM62z",
+                "name": "Arnold Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/L0IHjzfG7P.jpg",
+                "bodyParts": [
+                  "SHOULDERS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "ANTERIOR DELTOID"
+                ],
+                "secondaryMuscles": [
+                  "TRICEPS BRACHII",
+                  "LATERAL DELTOID",
+                  "SERRATUS ANTERIOR"
+                ],
+                "keywords": [
+                  "Arnold Dumbbell Press",
+                  "Shoulder Strengthening Exercises",
+                  "Arnold Press Workout",
+                  "Dumbbell Exercises for Shoulders",
+                  "Arnold Shoulder Press",
+                  "Bodybuilding Shoulder Workouts",
+                  "Arnold Schwarzenegger Shoulder Exercise",
+                  "How to do Arnold Press",
+                  "Dumbbell Arnold Press Technique",
+                  "Fitness Routine for Shoulder Muscles"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hs6camM22yBG",
+                "name": "Seated Shoulder Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/bQUAOjC7qA.jpg",
+                "bodyParts": [
+                  "SHOULDERS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "ANTERIOR DELTOID"
+                ],
+                "secondaryMuscles": [
+                  "PECTORALIS MAJOR CLAVICULAR HEAD",
+                  "TRICEPS BRACHII",
+                  "SERRATUS ANTERIOR",
+                  "LATERAL DELTOID"
+                ],
+                "keywords": [
+                  "Dumbbell Shoulder Press Exercise",
+                  "Seated Dumbbell Press Workout",
+                  "Shoulder Strengthening Exercises",
+                  "Dumbbell Exercises for Shoulders",
+                  "Seated Shoulder Press Routine",
+                  "Workout for Strong Shoulders",
+                  "Upper Body Dumbbell Exercise",
+                  "Seated Dumbbell Shoulder Press",
+                  "Shoulder Muscle Building Exercise",
+                  "Fitness Routine for Shoulder Press"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hsVHu7B1MTdr",
+                "name": "Palms In Incline Bench Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/DhC4s2apCJ.jpg",
+                "bodyParts": [
+                  "UPPER ARMS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "TRICEPS BRACHII"
+                ],
+                "secondaryMuscles": [
+                  "BRACHIORADIALIS",
+                  "ADDUCTOR BREVIS",
+                  "ANTERIOR DELTOID",
+                  "BRACHIALIS",
+                  "PECTORALIS MAJOR CLAVICULAR HEAD",
+                  "BICEPS BRACHII",
+                  "ADDUCTOR MAGNUS"
+                ],
+                "keywords": [
+                  "Dumbbell Incline Bench Press",
+                  "Upper Arm Workouts",
+                  "Dumbbell Exercise for Arms",
+                  "Incline Bench Press with Palms In",
+                  "Gym Exercise for Upper Arms",
+                  "Strength Training for Arms",
+                  "Palms In Dumbbell Press",
+                  "Incline Bench Dumbbell Workout",
+                  "Arm Toning Exercises",
+                  "Fitness Routine for Upper Arms"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hXfpvSshoXWG",
+                "name": "Dumbbell Clean and Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/1OBFu6DAxW.jpg",
+                "bodyParts": [
+                  "SHOULDERS",
+                  "BICEPS",
+                  "BACK",
+                  "THIGHS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "WEIGHTLIFTING",
+                "targetMuscles": [
+                  "BICEPS BRACHII",
+                  "ANTERIOR DELTOID",
+                  "STERNOCLEIDOMASTOID",
+                  "POSTERIOR DELTOID",
+                  "TRICEPS BRACHII",
+                  "RECTUS ABDOMINIS",
+                  "LATISSIMUS DORSI"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS",
+                  "DEEP HIP EXTERNAL ROTATORS",
+                  "LATERAL DELTOID",
+                  "ERECTOR SPINAE"
+                ],
+                "keywords": [
+                  "Dumbbell Clean and Press workout",
+                  "Weightlifting with Dumbbells",
+                  "Strength training exercises",
+                  "Full body workout with Dumbbells",
+                  "Dumbbell Clean and Press technique",
+                  "Dumbbell exercises for weightlifting",
+                  "Clean and Press dumbbell routine",
+                  "Home weightlifting exercises",
+                  "Dumbbell Clean and Press for muscle gain",
+                  "Intense Dumbbell Clean and Press workout."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hxnFMotsXTj3",
+                "name": "Bench Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/A8OLBqBa26.jpg",
+                "bodyParts": [
+                  "CHEST"
+                ],
+                "equipments": [
+                  "BARBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "PECTORALIS MAJOR STERNAL HEAD"
+                ],
+                "secondaryMuscles": [
+                  "TRICEPS BRACHII",
+                  "ANTERIOR DELTOID",
+                  "PECTORALIS MAJOR CLAVICULAR HEAD"
+                ],
+                "keywords": [
+                  "Chest workout with barbell",
+                  "Barbell bench press exercise",
+                  "Strength training for chest",
+                  "Upper body workout with barbell",
+                  "Barbell chest exercises",
+                  "Bench press for chest muscles",
+                  "Building chest muscles with bench press",
+                  "Chest strengthening with barbell",
+                  "Bench press workout routine",
+                  "Barbell exercises for chest muscle growth"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hyNf5GebszTf",
+                "name": "Dumbbell Rear Delt Fly ",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/6Ak3e2G7EC.jpg",
+                "bodyParts": [
+                  "SHOULDERS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "POSTERIOR DELTOID"
+                ],
+                "secondaryMuscles": [
+                  "INFRASPINATUS",
+                  "TRAPEZIUS LOWER FIBERS",
+                  "TRAPEZIUS MIDDLE FIBERS",
+                  "TERES MINOR",
+                  "LATERAL DELTOID"
+                ],
+                "keywords": [
+                  "Dumbbell Rear Delt Fly workout",
+                  "Shoulder strengthening exercises with Dumbbell",
+                  "Dumbbell exercises for shoulder muscles",
+                  "Rear Delt Fly workout routine",
+                  "Dumbbell workouts for deltoids",
+                  "Shoulder muscle building with Dumbbell",
+                  "Dumbbell Rear Delt Fly technique",
+                  "How to do Dumbbell Rear Delt Fly",
+                  "Dumbbell exercise for rear deltoids",
+                  "Strengthening shoulders with Rear Delt Fly"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hZ7uoN5JnUJY",
+                "name": "Dumbbell Decline One Arm Hammer Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/hxFWa9nXih.jpg",
+                "bodyParts": [
+                  "UPPER ARMS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "PECTORALIS MAJOR STERNAL HEAD"
+                ],
+                "secondaryMuscles": [
+                  "TRICEPS BRACHII",
+                  "PECTORALIS MAJOR CLAVICULAR HEAD",
+                  "ANTERIOR DELTOID"
+                ],
+                "keywords": [
+                  "One Arm Dumbbell Press",
+                  "Decline Hammer Press",
+                  "Upper Arms Dumbbell Exercise",
+                  "Single Arm Decline Press",
+                  "Dumbbell Decline Hammer Workout",
+                  "Upper Arms Strength Training",
+                  "One Arm Dumbbell Workout",
+                  "Hammer Press Arm Exercise",
+                  "Decline Dumbbell Press for Arms",
+                  "Single Arm Hammer Press Exercise"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Bent Over Row (Chèo thuyền tạ đòn)",
+          "target_muscle": "Lưng (Back)",
+          "sets": 3,
+          "reps": "8-10",
+          "rest_seconds": 90,
+          "notes": "Giữ lưng song song hoặc hơi chếch so với mặt đất",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 1,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hY9EdwkdGz9a",
+                "name": "Dumbbell One Arm Bent-over Row",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/yJd6FeW6VA.jpg",
+                "bodyParts": [
+                  "BACK"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "TERES MINOR",
+                  "INFRASPINATUS",
+                  "TRAPEZIUS MIDDLE FIBERS",
+                  "TRAPEZIUS LOWER FIBERS",
+                  "TERES MAJOR",
+                  "LATISSIMUS DORSI"
+                ],
+                "secondaryMuscles": [
+                  "BRACHIORADIALIS",
+                  "PECTORALIS MAJOR STERNAL HEAD",
+                  "POSTERIOR DELTOID",
+                  "BRACHIALIS"
+                ],
+                "keywords": [
+                  "Dumbbell One Arm Row workout",
+                  "Back exercises with Dumbbell",
+                  "One Arm Bent-over Row routine",
+                  "Strength training for back",
+                  "Dumbbell workouts for back",
+                  "Single arm dumbbell row",
+                  "Bent-over row with dumbbell",
+                  "Back strengthening exercises",
+                  "One hand dumbbell row",
+                  "Upper back workouts with dumbbell"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Dumbbell Shoulder Press (Đẩy vai tạ đơn)",
+          "target_muscle": "Vai (Shoulders)",
+          "sets": 3,
+          "reps": "10-12",
+          "rest_seconds": 60,
+          "notes": "Ngồi ghế có tựa lưng để ổn định",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 13,
+              "hasNextPage": true,
+              "hasPreviousPage": false,
+              "nextCursor": "exr_41n2hs6camM22yBG"
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hbLX4XH8xgN7",
+                "name": "Dumbbell Single Leg Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/bAEQLWIqH4.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Dumbbell Calf Raise Exercise",
+                  "Single Leg Calf Workout with Dumbbell",
+                  "Dumbbell Exercise for Strong Calves",
+                  "Strengthen Calves with Dumbbell",
+                  "One Leg Dumbbell Calf Raise",
+                  "Dumbbell Workout for Calves",
+                  "Single Leg Calf Raise with Weights",
+                  "Dumbbell Single Leg Calf Strengthening",
+                  "Calf Muscle Building with Dumbbell",
+                  "Dumbbell Weighted Single Leg Calf Raise."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hcw2FN534HcA",
+                "name": "Dumbbell Stiff Leg Deadlift",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/1aHXOCzatq.jpg",
+                "bodyParts": [
+                  "HIPS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "ERECTOR SPINAE",
+                  "GLUTEUS MAXIMUS"
+                ],
+                "secondaryMuscles": [
+                  "HAMSTRINGS"
+                ],
+                "keywords": [
+                  "Dumbbell Stiff Leg Deadlift tutorial",
+                  "Hips workout with Dumbbells",
+                  "Stiff Leg Deadlift exercise guide",
+                  "Strengthening Hips with Dumbbell Deadlift",
+                  "Dumbbell exercises for hip muscles",
+                  "Dumbbell Stiff Leg Deadlift technique",
+                  "Hip targeting workouts with Dumbbells",
+                  "How to do Dumbbell Stiff Leg Deadlift",
+                  "Dumbbell Deadlift for hip strength",
+                  "Instruction for Dumbbell Stiff Leg Deadlift."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hdHtZrMPkcqY",
+                "name": "Dumbbell Lying Floor Skull Crusher",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/LqKaE2JobC.jpg",
+                "bodyParts": [
+                  "UPPER ARMS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "TRICEPS BRACHII"
+                ],
+                "secondaryMuscles": [],
+                "keywords": [
+                  "Dumbbell Skull Crusher Workout",
+                  "Upper Arm Dumbbell Exercise",
+                  "Dumbbell Lying Tricep Exercise",
+                  "Floor Skull Crusher Dumbbell Workout",
+                  "Arm Toning Dumbbell Exercise",
+                  "Tricep Strengthening Skull Crusher",
+                  "Dumbbell Lying Floor Exercise for Arms",
+                  "Skull Crusher Arm Workout",
+                  "Dumbbell Exercise for Upper Arms",
+                  "Floor Tricep Workout with Dumbbells."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hgCHNgtVLHna",
+                "name": "Cross Body Hammer Curl",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/6vI4gkByYk.jpg",
+                "bodyParts": [
+                  "FOREARMS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "BRACHIORADIALIS"
+                ],
+                "secondaryMuscles": [
+                  "BICEPS BRACHII",
+                  "BRACHIALIS"
+                ],
+                "keywords": [
+                  "Dumbbell Cross Body Hammer Curl",
+                  "Forearm strengthening exercises",
+                  "Dumbbell exercises for arms",
+                  "Cross Body Hammer Curl technique",
+                  "How to do Cross Body Hammer Curl",
+                  "Bicep and forearm workouts",
+                  "Dumbbell Hammer Curl variations",
+                  "Cross Body Dumbbell Curl",
+                  "Arm workouts with Dumbbells",
+                  "Effective forearm exercises with Dumbbells"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hjuGpcex14w7",
+                "name": "Lateral Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/qODXfaAVcz.jpg",
+                "bodyParts": [
+                  "SHOULDERS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "LATERAL DELTOID"
+                ],
+                "secondaryMuscles": [
+                  "SERRATUS ANTERIOR",
+                  "ANTERIOR DELTOID"
+                ],
+                "keywords": [
+                  "Dumbbell Lateral Raise",
+                  "Shoulder Strengthening Exercises",
+                  "Dumbbell Exercises for Shoulders",
+                  "Lateral Raise Workout",
+                  "Shoulder Muscle Building Exercises",
+                  "Dumbbell Shoulder Raise",
+                  "Lateral Dumbbell Raise Technique",
+                  "Shoulder Toning Exercises with Dumbbells",
+                  "How to do Lateral Raises",
+                  "Dumbbell Lateral Lifts."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hMRXm49mM62z",
+                "name": "Arnold Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/L0IHjzfG7P.jpg",
+                "bodyParts": [
+                  "SHOULDERS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "ANTERIOR DELTOID"
+                ],
+                "secondaryMuscles": [
+                  "TRICEPS BRACHII",
+                  "LATERAL DELTOID",
+                  "SERRATUS ANTERIOR"
+                ],
+                "keywords": [
+                  "Arnold Dumbbell Press",
+                  "Shoulder Strengthening Exercises",
+                  "Arnold Press Workout",
+                  "Dumbbell Exercises for Shoulders",
+                  "Arnold Shoulder Press",
+                  "Bodybuilding Shoulder Workouts",
+                  "Arnold Schwarzenegger Shoulder Exercise",
+                  "How to do Arnold Press",
+                  "Dumbbell Arnold Press Technique",
+                  "Fitness Routine for Shoulder Muscles"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2howQHvcrcrW6",
+                "name": "Front Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/7ap5Us3CPK.jpg",
+                "bodyParts": [
+                  "SHOULDERS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "ANTERIOR DELTOID"
+                ],
+                "secondaryMuscles": [
+                  "SERRATUS ANTERIOR",
+                  "LATERAL DELTOID",
+                  "PECTORALIS MAJOR CLAVICULAR HEAD"
+                ],
+                "keywords": [
+                  "Dumbbell Front Raise workout",
+                  "Shoulder strengthening exercises",
+                  "Dumbbell exercises for shoulders",
+                  "Front Raise workout routine",
+                  "How to do Front Raises",
+                  "Shoulder workout with dumbbells",
+                  "Dumbbell Front Raise technique",
+                  "Improving shoulder muscles with Front Raises",
+                  "Front Raise shoulder exercise",
+                  "Detailed guide for Dumbbell Front Raise."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hQDiSwTZXM4F",
+                "name": "Goblet Squat",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/lwT5fwjbAU.jpg",
+                "bodyParts": [
+                  "THIGHS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "QUADRICEPS",
+                  "HAMSTRINGS",
+                  "GLUTEUS MAXIMUS"
+                ],
+                "secondaryMuscles": [
+                  "ERECTOR SPINAE",
+                  "ADDUCTOR MAGNUS",
+                  "GASTROCNEMIUS"
+                ],
+                "keywords": [
+                  "Goblet Squat Workout",
+                  "Dumbbell Goblet Squat",
+                  "Thigh Toning Exercises",
+                  "Dumbbell Exercises for Thighs",
+                  "Goblet Squat Thigh Workout",
+                  "Strengthen Thighs with Goblet Squat",
+                  "Dumbbell Goblet Squat Technique",
+                  "Goblet Squat for Leg Muscle",
+                  "Thigh Strengthening Exercises",
+                  "Goblet Squat with Dumbbell."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hQp1pR7heQq9",
+                "name": "Dumbbell Stiff Leg Deadlift ",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/4TFtrlbBxS.jpg",
+                "bodyParts": [
+                  "THIGHS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GLUTEUS MAXIMUS",
+                  "ERECTOR SPINAE"
+                ],
+                "secondaryMuscles": [
+                  "HAMSTRINGS"
+                ],
+                "keywords": [
+                  "Dumbbell Stiff Leg Deadlift workout",
+                  "Thigh strengthening exercises with dumbbells",
+                  "Dumbbell exercises for thighs",
+                  "Stiff Leg Deadlift using dumbbells",
+                  "Dumbbell workout for thigh muscles",
+                  "How to do Dumbbell Stiff Leg Deadlift",
+                  "Thigh toning dumbbell exercises",
+                  "Stiff Leg Deadlift for thigh strength",
+                  "Dumbbell training for stronger thighs",
+                  "Techniques for Dumbbell Stiff Leg Deadlift"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hs6camM22yBG",
+                "name": "Seated Shoulder Press",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/bQUAOjC7qA.jpg",
+                "bodyParts": [
+                  "SHOULDERS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "ANTERIOR DELTOID"
+                ],
+                "secondaryMuscles": [
+                  "PECTORALIS MAJOR CLAVICULAR HEAD",
+                  "TRICEPS BRACHII",
+                  "SERRATUS ANTERIOR",
+                  "LATERAL DELTOID"
+                ],
+                "keywords": [
+                  "Dumbbell Shoulder Press Exercise",
+                  "Seated Dumbbell Press Workout",
+                  "Shoulder Strengthening Exercises",
+                  "Dumbbell Exercises for Shoulders",
+                  "Seated Shoulder Press Routine",
+                  "Workout for Strong Shoulders",
+                  "Upper Body Dumbbell Exercise",
+                  "Seated Dumbbell Shoulder Press",
+                  "Shoulder Muscle Building Exercise",
+                  "Fitness Routine for Shoulder Press"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Pull-ups (Hít xà đơn) hoặc Assisted Pull-ups",
+          "target_muscle": "Lưng xô (Lats)",
+          "sets": 3,
+          "reps": "Tối đa (Max)",
+          "rest_seconds": 90,
+          "notes": "Cố gắng kéo cằm vượt xà",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 2,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hftBVLiXgtRQ",
+                "name": "Wide Grip Pull-Up",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/KTxTtuwOqD.jpg",
+                "bodyParts": [
+                  "BACK"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "LATISSIMUS DORSI"
+                ],
+                "secondaryMuscles": [
+                  "TERES MAJOR",
+                  "BRACHIORADIALIS",
+                  "BRACHIALIS",
+                  "TRAPEZIUS MIDDLE FIBERS",
+                  "BICEPS BRACHII",
+                  "TRAPEZIUS LOWER FIBERS"
+                ],
+                "keywords": [
+                  "Wide Grip Pull-Up workout",
+                  "Bodyweight back exercise",
+                  "Pull-Up variations",
+                  "Wide grip back strengthening",
+                  "Bodyweight training for back",
+                  "Wide grip pull-up technique",
+                  "Back muscle workout",
+                  "No-equipment back exercise",
+                  "Upper body strength training",
+                  "Wide hand position pull-ups"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hsBtDXapcADg",
+                "name": "Pull-up",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/g0ZmaTcu2Q.jpg",
+                "bodyParts": [
+                  "BACK"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "LATISSIMUS DORSI"
+                ],
+                "secondaryMuscles": [
+                  "TRAPEZIUS LOWER FIBERS",
+                  "TERES MINOR",
+                  "BRACHIALIS",
+                  "POSTERIOR DELTOID",
+                  "TERES MAJOR",
+                  "TRAPEZIUS MIDDLE FIBERS",
+                  "INFRASPINATUS",
+                  "BRACHIORADIALIS"
+                ],
+                "keywords": [
+                  "Body weight back exercise",
+                  "Back strengthening pull-ups",
+                  "Bodyweight pull-up workout",
+                  "Upper body workout",
+                  "Home back exercises",
+                  "Pull-up training",
+                  "Back muscle development exercises",
+                  "No-equipment back workout",
+                  "Strengthening back with pull-ups",
+                  "Bodyweight exercises for back."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Dips (Xà kép) hoặc Bench Dips",
+          "target_muscle": "Ngực dưới & Tay sau (Chest/Triceps)",
+          "sets": 3,
+          "reps": "10-12",
+          "rest_seconds": 60,
+          "notes": "Hơi nghiêng người về trước để ăn vào ngực",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 0,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": []
+          }
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "session_name": "Cardio & Cơ bụng (Cardio & Abs)",
+      "focus": "Tim mạch & Cơ bụng (Cardio & Core)",
+      "duration_minutes": 45,
+      "exercises": [
+        {
+          "name": "Brisk Walking / Light Jogging (Đi bộ nhanh/Chạy bộ nhẹ)",
+          "target_muscle": "Tim mạch (Cardio)",
+          "sets": 1,
+          "reps": "30 phút",
+          "rest_seconds": 0,
+          "notes": "Giữ nhịp tim ở mức 60-70% tối đa",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 0,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": []
+          }
+        },
+        {
+          "name": "Plank (Ván)",
+          "target_muscle": "Cơ lõi (Core)",
+          "sets": 3,
+          "reps": "45-60 giây",
+          "rest_seconds": 60,
+          "notes": "Gồng chặt cơ bụng, không để võng lưng",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 4,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hKoQnnSRPZrE",
+                "name": "Front Plank with Leg Lift ",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/DxSAe61yWc.jpg",
+                "bodyParts": [
+                  "HIPS",
+                  "WAIST"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "RECTUS ABDOMINIS",
+                  "TRANSVERSUS ABDOMINIS"
+                ],
+                "secondaryMuscles": [
+                  "SARTORIUS",
+                  "TENSOR FASCIAE LATAE"
+                ],
+                "keywords": [
+                  "Bodyweight exercise for hips",
+                  "Waist toning workouts",
+                  "Front plank variations",
+                  "Leg lift exercises",
+                  "Core strengthening exercises",
+                  "Bodyweight workout for waist",
+                  "Hips and waist exercises",
+                  "Plank with leg lift routine",
+                  "Bodyweight hip exercises",
+                  "Waist slimming workouts"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2htzPyjcc3Mt2",
+                "name": "Front Plank Toe Tap ",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/AQaJ7ysnmD.jpg",
+                "bodyParts": [
+                  "WAIST"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "SERRATUS ANTE",
+                  "RECTUS ABDOMINIS"
+                ],
+                "secondaryMuscles": [],
+                "keywords": [
+                  "Bodyweight Waist Exercise",
+                  "Front Plank Toe Tap Workout",
+                  "Core Strengthening Exercises",
+                  "Bodyweight Plank Variations",
+                  "Waist Toning Exercises",
+                  "Front Plank Toe Tap Technique",
+                  "Home Workout for Waist",
+                  "No-equipment Waist Exercise",
+                  "Plank Exercises for Core",
+                  "Bodyweight Exercise for Waist Toning"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hXQw5yAbbXL8",
+                "name": "Front Plank",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/mgFlomC4R9.jpg",
+                "bodyParts": [
+                  "WAIST"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "RECTUS ABDOMINIS"
+                ],
+                "secondaryMuscles": [
+                  "QUADRICEPS",
+                  "OBLIQUES",
+                  "TENSOR FASCIAE LATAE",
+                  "SERRATUS ANTERIOR"
+                ],
+                "keywords": [
+                  "Body weight exercise for waist",
+                  "Front Plank workout",
+                  "Core strengthening exercises",
+                  "Waist toning exercises",
+                  "Bodyweight Plank routine",
+                  "Exercises for a slimmer waist",
+                  "Home workout for waist",
+                  "Front Plank for core strength",
+                  "Waist reduction exercises",
+                  "Belly fat burning exercises"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hy8pKXtzuBh8",
+                "name": "Elbow Up and Down Dynamic Plank",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/3tZIhVrazy.jpg",
+                "bodyParts": [
+                  "UPPER ARMS"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "RECTUS ABDOMINIS",
+                  "SOLEUS"
+                ],
+                "secondaryMuscles": [
+                  "SERRATUS ANTE",
+                  "DEEP HIP EXTERNAL ROTATORS"
+                ],
+                "keywords": [
+                  "Bodyweight Exercise for Upper Arms",
+                  "Dynamic Plank Variations",
+                  "Elbow Plank Workout",
+                  "Up and Down Plank Exercise",
+                  "Arm Strengthening Exercises",
+                  "Bodyweight Plank Movements",
+                  "Upper Arm Toning Exercises",
+                  "Dynamic Elbow Plank",
+                  "Bodyweight Upper Arm Workouts",
+                  "Elbow Up and Down Plank Routine"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Lying Leg Raises (Nằm đá chân)",
+          "target_muscle": "Bụng dưới (Lower Abs)",
+          "sets": 3,
+          "reps": "15-20",
+          "rest_seconds": 60,
+          "notes": "Hạ chân chậm, không chạm đất",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 3,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hMydkzFvswVX",
+                "name": "Side Two Front Toe Touching ",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/jJOZ9F9HyC.jpg",
+                "bodyParts": [
+                  "BACK",
+                  "HIPS",
+                  "WAIST"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "PECTINEUS",
+                  "SERRATUS ANTE"
+                ],
+                "secondaryMuscles": [],
+                "keywords": [
+                  "Body weight exercise for back",
+                  "Side Two Front Toe Touching workout",
+                  "Waist toning exercises",
+                  "Hips strengthening workout",
+                  "Back stretching exercises",
+                  "Body weight workout for hips and waist",
+                  "Side Two Front Toe Touching routine",
+                  "Waist and back exercises",
+                  "Body weight exercises for hips",
+                  "Toe touching exercises for back and waist."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hq3Wm6ANkgUz",
+                "name": "Lying Leg Raise and Hold",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/URFCnmUsli.jpg",
+                "bodyParts": [
+                  "HIPS"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "ILIOPSOAS"
+                ],
+                "secondaryMuscles": [
+                  "RECTUS ABDOMINIS",
+                  "QUADRICEPS"
+                ],
+                "keywords": [
+                  "Bodyweight hip exercise",
+                  "Lying leg raise workout",
+                  "Hip strengthening exercises",
+                  "Bodyweight exercises for hips",
+                  "Lying leg hold exercise",
+                  "Leg raise and hold workout",
+                  "Hip targeting bodyweight workout",
+                  "Strengthening hips with leg raises",
+                  "Bodyweight leg raise exercise",
+                  "Home workout for hip strength"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hqfZb8UHBvB9",
+                "name": "Alternate Lying Floor Leg Raise ",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/F13NYUkmzS.jpg",
+                "bodyParts": [
+                  "HIPS",
+                  "WAIST"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "RECTUS ABDOMINIS",
+                  "ILIOPSOAS"
+                ],
+                "secondaryMuscles": [
+                  "SARTORIUS",
+                  "ADDUCTOR BREVIS",
+                  "ADDUCTOR MAGNUS",
+                  "QUADRICEPS",
+                  "TENSOR FASCIAE LATAE",
+                  "PECTINEUS",
+                  "OBLIQUES",
+                  "ADDUCTOR LONGUS"
+                ],
+                "keywords": [
+                  "Bodyweight leg raise exercise",
+                  "Hips and waist workout",
+                  "Alternate lying leg raise",
+                  "Bodyweight exercise for hips",
+                  "Home workout for waist",
+                  "Leg raise for hip strength",
+                  "Floor leg raise exercise",
+                  "Strengthen waist with leg raise",
+                  "Bodyweight workout for hips and waist",
+                  "Alternate lying floor exercise for hips"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Russian Twists (Xoay người kiểu Nga)",
+          "target_muscle": "Cơ liên sườn (Obliques)",
+          "sets": 3,
+          "reps": "20 mỗi bên",
+          "rest_seconds": 60,
+          "notes": "Có thể cầm thêm tạ nhẹ để tăng độ khó",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 1,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hWVVEwU54UtF",
+                "name": "Russian Twist",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/Z50HKjVbLP.jpg",
+                "bodyParts": [
+                  "WAIST"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "OBLIQUES"
+                ],
+                "secondaryMuscles": [
+                  "ILIOPSOAS"
+                ],
+                "keywords": [
+                  "Russian Twist workout",
+                  "Bodyweight exercise for waist",
+                  "Waist-targeting exercises",
+                  "Russian Twist bodyweight workout",
+                  "Exercise for slim waist",
+                  "Russian Twist for waist reduction",
+                  "Bodyweight waist exercises",
+                  "Waist toning Russian Twist",
+                  "Russian Twist waist workout",
+                  "Home exercise for waist shaping"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "session_name": "Thân dưới (Lower Body) - Hypertrophy Focus",
+      "focus": "Thân dưới (Lower Body)",
+      "duration_minutes": 60,
+      "exercises": [
+        {
+          "name": "Romanian Deadlift (RDL)",
+          "target_muscle": "Đùi sau, Mông (Hamstrings, Glutes)",
+          "sets": 4,
+          "reps": "10-12",
+          "rest_seconds": 90,
+          "notes": "Cảm nhận sự căng ở đùi sau, không gù lưng",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 1,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hn8rpbYihzEW",
+                "name": "Romanian Deadlift",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/3wgSOkOkH5.jpg",
+                "bodyParts": [
+                  "HIPS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "HAMSTRINGS",
+                  "GLUTEUS MAXIMUS"
+                ],
+                "secondaryMuscles": [
+                  "QUADRICEPS",
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Dumbbell Romanian Deadlift workout",
+                  "Hip strengthening exercises with Dumbbell",
+                  "Dumbbell RDL for hip muscles",
+                  "Romanian Deadlift hip workout",
+                  "Strengthening hips with Romanian Deadlift",
+                  "Dumbbell exercise for hip muscles",
+                  "Hip-focused Romanian Deadlift",
+                  "Dumbbell Romanian Deadlift for hip strength",
+                  "Romanian Deadlift training for hips",
+                  "Hip targeting exercises with Dumbbell."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Walking Lunges (Chùng chân bước đi)",
+          "target_muscle": "Mông, Đùi trước (Glutes, Quads)",
+          "sets": 3,
+          "reps": "12 mỗi chân",
+          "rest_seconds": 60,
+          "notes": "Bước dài để tập trung vào mông",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 2,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hmFcGGUCS289",
+                "name": "Walking High Knees Lunge",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/ZxaRouBw7h.jpg",
+                "bodyParts": [
+                  "THIGHS",
+                  "QUADRICEPS",
+                  "HAMSTRINGS",
+                  "CALVES",
+                  "HIPS"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "CARDIO",
+                "targetMuscles": [
+                  "TENSOR FASCIAE LATAE",
+                  "SPLENIUS",
+                  "RECTUS ABDOMINIS",
+                  "QUADRICEPS"
+                ],
+                "secondaryMuscles": [
+                  "HAMSTRINGS",
+                  "BICEPS BRACHII",
+                  "GRACILIS",
+                  "SARTORIUS"
+                ],
+                "keywords": [
+                  "High Knees Lunge Workout",
+                  "Bodyweight Cardio Exercise",
+                  "Walking Lunge with High Knees",
+                  "Bodyweight High Knees Lunge",
+                  "Cardiovascular Walking Lunge Exercise",
+                  "High Knees Lunge Bodyweight Training",
+                  "Walking High Knees Lunge Cardio Workout",
+                  "High Knees Bodyweight Lunge Exercise",
+                  "Cardio Training with Walking High Knees Lunge",
+                  "Bodyweight Exercise for Cardio - Walking High Knees Lunge"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hQHmRSoUkk9F",
+                "name": "Walking Lunge",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/g2s9vxBfWN.jpg",
+                "bodyParts": [
+                  "QUADRICEPS",
+                  "THIGHS"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GLUTEUS MAXIMUS",
+                  "QUADRICEPS"
+                ],
+                "secondaryMuscles": [
+                  "ADDUCTOR MAGNUS",
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Bodyweight exercise for thighs",
+                  "Quadriceps strengthening exercise",
+                  "Walking Lunge workout",
+                  "Bodyweight lunge movement",
+                  "Thigh toning exercises",
+                  "Quadricep exercises with no equipment",
+                  "Walking Lunge for leg muscle",
+                  "Bodyweight exercises for lower body",
+                  "Walking Lunge technique",
+                  "Strengthening thighs with lunges."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Goblet Squat (Squat với tạ đơn trước ngực)",
+          "target_muscle": "Đùi trước (Quads)",
+          "sets": 3,
+          "reps": "12-15",
+          "rest_seconds": 60,
+          "notes": "Giữ tạ sát ngực, xuống sâu",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 1,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hQDiSwTZXM4F",
+                "name": "Goblet Squat",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/lwT5fwjbAU.jpg",
+                "bodyParts": [
+                  "THIGHS"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "QUADRICEPS",
+                  "HAMSTRINGS",
+                  "GLUTEUS MAXIMUS"
+                ],
+                "secondaryMuscles": [
+                  "ERECTOR SPINAE",
+                  "ADDUCTOR MAGNUS",
+                  "GASTROCNEMIUS"
+                ],
+                "keywords": [
+                  "Goblet Squat Workout",
+                  "Dumbbell Goblet Squat",
+                  "Thigh Toning Exercises",
+                  "Dumbbell Exercises for Thighs",
+                  "Goblet Squat Thigh Workout",
+                  "Strengthen Thighs with Goblet Squat",
+                  "Dumbbell Goblet Squat Technique",
+                  "Goblet Squat for Leg Muscle",
+                  "Thigh Strengthening Exercises",
+                  "Goblet Squat with Dumbbell."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Seated Calf Raises (Nhón bắp chân ngồi)",
+          "target_muscle": "Bắp chân (Calves)",
+          "sets": 3,
+          "reps": "15-20",
+          "rest_seconds": 60,
+          "notes": "Tập trung vào cơ bắp chân sâu (Soleus)",
+          "apiResult": {
+            "success": true,
+            "meta": {
+              "total": 7,
+              "hasNextPage": false,
+              "hasPreviousPage": false
+            },
+            "data": [
+              {
+                "exerciseId": "exr_41n2hbLX4XH8xgN7",
+                "name": "Dumbbell Single Leg Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/bAEQLWIqH4.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "DUMBBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Dumbbell Calf Raise Exercise",
+                  "Single Leg Calf Workout with Dumbbell",
+                  "Dumbbell Exercise for Strong Calves",
+                  "Strengthen Calves with Dumbbell",
+                  "One Leg Dumbbell Calf Raise",
+                  "Dumbbell Workout for Calves",
+                  "Single Leg Calf Raise with Weights",
+                  "Dumbbell Single Leg Calf Strengthening",
+                  "Calf Muscle Building with Dumbbell",
+                  "Dumbbell Weighted Single Leg Calf Raise."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hcm5HH6H684G",
+                "name": "Calf Raise from Deficit with Chair Supported",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/po63VThsX2.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Deficit Calf Raise with Chair Support",
+                  "Bodyweight Calf Exercise",
+                  "Calves Workout at Home",
+                  "Chair Supported Calf Raises",
+                  "Calf Strengthening Exercise",
+                  "Bodyweight Deficit Calf Raises",
+                  "Fitness Routine for Calves",
+                  "Chair Assisted Calf Workout",
+                  "Home Exercise for Strong Calves",
+                  "Bodyweight Exercise for Calf Muscles"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hhiWL8njJDZe",
+                "name": "Lever Seated Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/9TeNhxGH3F.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "LEVERAGE MACHINE"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "SOLEUS"
+                ],
+                "secondaryMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "keywords": [
+                  "Leverage Calf Workout",
+                  "Seated Calf Raise Machine Exercise",
+                  "Lever Machine Calf Training",
+                  "Calves Strengthening with Lever Machine",
+                  "Seated Lever Calf Raise Technique",
+                  "Lever Seated Calf Muscle Exercise",
+                  "Calf Building with Leverage Machine",
+                  "Lever Seated Calf Workout",
+                  "Leg Exercise with Lever Machine",
+                  "Muscle Toning Lever Seated Calf Raise."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hhumxqyAFuTb",
+                "name": "One Leg Floor Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/UxHTb10GjI.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Bodyweight calf exercises",
+                  "One leg calf raise workout",
+                  "Calf strengthening exercises",
+                  "Single leg floor calf raise",
+                  "Bodyweight exercises for calves",
+                  "Home workouts for calf muscles",
+                  "No-equipment calf workouts",
+                  "One-legged calf raise without weights",
+                  "Strength training for calves",
+                  "Bodyweight calf muscle exercises"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hSGs9Q3NVGhs",
+                "name": "Bodyweight Standing Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/HbR3LMueKg.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BODY WEIGHT"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Bodyweight calf exercises",
+                  "Standing calf raises without weights",
+                  "No-equipment calf workout",
+                  "Bodyweight exercises for stronger calves",
+                  "Home calf muscle workout",
+                  "Bodyweight standing calf raise technique",
+                  "Improving calf muscles at home",
+                  "Body weight calf strengthening exercises",
+                  "Standing calf raises bodyweight workout",
+                  "Bodyweight workout for calf muscles"
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hTs4q3ihihZs",
+                "name": "Seated Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/4TWa5X9NV0.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BARBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Seated Calf Raise workout",
+                  "Barbell Calf exercises",
+                  "Strengthening Calves with Barbell",
+                  "Seated Calf Raise technique",
+                  "Barbell exercises for calves",
+                  "How to do Seated Calf Raises",
+                  "Gym workouts for calf muscles",
+                  "Seated Barbell Calf Raise",
+                  "Calf muscle building exercises",
+                  "Detailed guide on Seated Calf Raises."
+                ]
+              },
+              {
+                "exerciseId": "exr_41n2hvzxocyjoGgL",
+                "name": "Standing Leg Calf Raise",
+                "imageUrl": "https://cdn.exercisedb.dev/media/w/images/uA2GpJrwkM.jpg",
+                "bodyParts": [
+                  "CALVES"
+                ],
+                "equipments": [
+                  "BARBELL"
+                ],
+                "exerciseType": "STRENGTH",
+                "targetMuscles": [
+                  "GASTROCNEMIUS"
+                ],
+                "secondaryMuscles": [
+                  "SOLEUS"
+                ],
+                "keywords": [
+                  "Barbell Calf Raise",
+                  "Leg Calf Raise with Barbell",
+                  "Strengthening Calves with Barbell",
+                  "Barbell Exercise for Calf Muscles",
+                  "Standing Calf Workout",
+                  "Barbell Calves Training",
+                  "Standing Leg Calf Raise Technique",
+                  "How to do Standing Leg Calf Raise",
+                  "Barbell Workout for Strong Calves",
+                  "Standing Calf Raise with Barbell Exercise."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
